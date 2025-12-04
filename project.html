@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instant — Free Restaurant Template</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:400,600&family=Montserrat:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-Xx8ZxX+3YpZP6oZX6mE6xPD58Ll35H5TADaBrZEcD3xKhsR4HIX66D+QP9en5ZaY1f3T5iAG2wE8xmPKXW0ZKw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <nav class="site-nav" id="pb-navbar">
+        <div class="container">
+            <a class="brand mobile-only" href="#home">
+                <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/logo.png" alt="Instant logo" class="logo-light">
+                <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/logo-dark.png" alt="Instant logo dark" class="logo-dark">
+            </a>
+            <input type="checkbox" id="nav-toggle">
+            <label for="nav-toggle" class="nav-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="#section-home">Home</a></li>
+                <li><a href="#section-about">About</a></li>
+                <li><a href="#section-menu">Menu</a></li>
+                <li class="logo-center desktop-only">
+                    <a href="#section-home" aria-label="Instant logo">
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/logo.png" alt="Instant logo" class="logo-light">
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/logo-dark.png" alt="Instant logo" class="logo-dark">
+                    </a>
+                </li>
+                <li><a href="#section-gallery">Gallery</a></li>
+                <li><a href="#section-events">Events</a></li>
+                <li><a href="#section-contact">Contact</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <header class="hero cover" id="section-home" style="background-image: url('https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg')">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="hero-inner" data-animate>
+
+                <a href="https://vimeo.com/channels/staffpicks/93951774" class="play-btn" target="_blank" rel="noreferrer">
+                    <i class="fa-solid fa-play"></i>
+                </a>
+                <h1>The Lean Restaurant</h1>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                <a href="#section-contact" class="btn btn-light">Reserve a table</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="pb-section" id="section-about">
+            <div class="container about">
+                <div class="about-gallery" data-animate>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_1.jpg" alt="Instant image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_2.jpg" alt="Instant image"></figure>
+                </div>
+                <div class="about-copy" data-animate>
+                    <h2 class="section-title">The Restaurant</h2>
+                    <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                    <p>A small river named Duden flows by their place and supplies it with the necessary regelialia.</p>
+                    <a href="#section-menu" class="link-inline">See our menu <i class="fa-solid fa-arrow-down"></i></a>
+                </div>
+            </div>
+    </section>
+
+        <section class="pb-section" id="section-menu">
+            <div class="container">
+                <div class="section-heading center" data-animate>
+                    <h2 class="section-title">Menu</h2>
+                </div>
+                <div class="menu-tabs" data-animate>
+                    <input type="radio" name="menu-tab" id="tab-food" checked>
+                    <label for="tab-food">Food</label>
+                    <input type="radio" name="menu-tab" id="tab-drinks">
+                    <label for="tab-drinks">Drinks</label>
+                    <input type="radio" name="menu-tab" id="tab-salads">
+                    <label for="tab-salads">Salads</label>
+                    <div class="menu-panels">
+                        <div class="menu-panel" data-panel="tab-food">
+                            <div class="menu-columns">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Eggplant Parmiagana</h3>
+                                            <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;13.95</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Fried Calamari</h3>
+                                            <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;15.50</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Sausage and Pepper</h3>
+                                            <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;17.35</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Potato and Egg</h3>
+                                            <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;11.50</span>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Eggplant Parmiagana</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;20.75</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Fried Calamari</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;18.00</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Sausage and Pepper</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;10.25</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Potato and Egg</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;21.95</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="menu-panel" data-panel="tab-drinks">
+                            <div class="menu-columns">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Fountain Soda</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;10.95</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Fresh Juices</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;12.50</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Coffee/Tea</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;5.35</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Unsweetened Tea</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;12.50</span>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Fountain Soda</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;10.95</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Fresh Juices</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;12.50</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Coffee/Tea</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;5.35</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Unsweetened Tea</h3>
+        <p>Far far away, behind the word mountains..</p>
+                                        </div>
+                                        <span class="price">&#8377;12.50</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="menu-panel" data-panel="tab-salads">
+                            <div class="menu-columns">
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Caesars Salad</h3>
+                                            <p>Romaine lettuce, croutons, and grated cheese</p>
+                                        </div>
+                                        <span class="price">&#8377;13.95</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Garden Salad</h3>
+                                            <p>Mixed greens, tomato, cucumber &amp; black olives</p>
+                                        </div>
+                                        <span class="price">&#8377;15.50</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Baby Greens</h3>
+                                            <p>Fresh mozzarella, tomato &amp; toasted peppers</p>
+                                        </div>
+                                        <span class="price">&#8377;17.35</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Cold Antipasto</h3>
+                                            <p>Romaine lettuce, croutons, and grated cheese</p>
+                                        </div>
+                                        <span class="price">&#8377;11.50</span>
+                                    </li>
+                                </ul>
+                                <ul>
+                                    <li>
+                                        <div>
+                                            <h3>Caesars Salad</h3>
+                                            <p>Romaine lettuce, croutons, and grated cheese</p>
+                                        </div>
+                                        <span class="price">&#8377;22.95</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Garden Salad</h3>
+                                            <p>Mixed greens, tomato, cucumber &amp; black olives</p>
+                                        </div>
+                                        <span class="price">&#8377;11.50</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Baby Greens</h3>
+                                            <p>Fresh mozzarella, tomato &amp; toasted peppers</p>
+                                        </div>
+                                        <span class="price">&#8377;14.35</span>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <h3>Cold Antipasto</h3>
+                                            <p>Romaine lettuce, croutons, and grated cheese</p>
+                                        </div>
+                                        <span class="price">&#8377;15.50</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+        <section class="pb-cover highlight" style="background-image: url('https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg')">
+            <div class="overlay"></div>
+            <div class="container" data-animate>
+                <h2>Delicious &amp; Nutritious</h2>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+    </section>
+
+        <section class="pb-section" id="section-gallery">
+            <div class="container">
+                <div class="section-heading center" data-animate>
+                    <h2 class="section-title">Gallery</h2>
+                </div>
+                <div class="gallery-masonry" data-animate>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_2.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_1.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/800x975/img_2.jpg" alt="Gallery image"></figure>
+                    <figure><img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Gallery image"></figure>
+                </div>
+            </div>
+    </section>
+
+        <section class="pb-section cyan">
+            <div class="container">
+                <div class="section-heading center" data-animate>
+                    <h2 class="section-title">What People Says...</h2>
+                </div>
+                <div class="testimonials" data-animate>
+                    <article>
+                        <div class="quote">&ldquo;</div>
+                        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/persons/person_1.jpg" alt="Garry Alexander">
+            <h3>Garry Alexander</h3>
+                        <span>@garry</span>
+                    </article>
+                    <article>
+                        <div class="quote">&ldquo;</div>
+                        <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/persons/person_5.jpg" alt="Deborah Smith">
+            <h3>Deborah Smith</h3>
+                        <span>@deborah</span>
+                    </article>
+                    <article>
+                        <div class="quote">&ldquo;</div>
+                        <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic life One day however a small line of blind text by the name of Lorem Ipsum decided to leave for the far World of Grammar.</p>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/persons/person_2.jpg" alt="James Robertson">
+             <h3>James Robertson</h3>
+                        <span>@james</span>
+                    </article>
+                </div>
+            </div>
+    </section>
+
+        <section class="pb-cover highlight" style="background-image: url('https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg')">
+            <div class="overlay"></div>
+            <div class="container" data-animate>
+                <h2>Good Food, Good Taste</h2>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+        </section>
+
+        <section class="pb-section bg-light" id="section-events">
+            <div class="container">
+                <div class="section-heading center" data-animate>
+                    <h2 class="section-title">Events</h2>
+                </div>
+                <div class="event-cards" data-animate>
+                    <article>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Events">
+                        <div>
+                            <small>December 2nd, 2017</small>
+                            <h3>Thanksgiving and Reflections</h3>
+                            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Events">
+                        <div>
+                            <small>December 10th, 2017</small>
+        <h3>Maker of Monday</h3>
+                            <p>Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language ocean.</p>
+                        </div>
+                    </article>
+                    <article>
+                        <img src="https://uicookies.com/demo/theme/instant/assets/images/restaurant/1900x1200/img_1.jpg" alt="Events">
+                        <div>
+                            <small>December 23rd, 2017</small>
+                            <h3>Family and Kids Promo</h3>
+                            <p>It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="pb-section contact" id="section-contact">
+            <div class="contact-wrapper">
+                <div class="contact-form" data-animate>
+                    <div class="section-heading center">
+                        <h2 class="section-title">Write us</h2>
+                    </div>
+                    <form>
+                        <div class="form-row">
+                            <label for="c-name">Name</label>
+                            <input type="text" id="c-name" placeholder="Your name">
+            </div>
+                        <div class="form-row">
+                            <label for="c-email">Email</label>
+                            <input type="email" id="c-email" placeholder="you@example.com">
+            </div>
+                        <div class="form-row full">
+                            <label for="c-message">Message</label>
+                            <textarea id="c-message" rows="6" placeholder="Tell us about your event..."></textarea>
+        </div>
+                        <button type="submit" class="btn btn-dark">Send Message</button>
+                    </form>
+    </div>
+                <div class="contact-map" data-animate>
+                    <div class="map-placeholder">
+                        <h3>Oops! Something went wrong.</h3>
+                        <p>This map placeholder mirrors the Instant demo until a live Google Maps key is added.</p>
+        </div>
+    </div>
+</div>
+        </section>
+    </main>
+
+    <footer class="site-footer bg-light">
+        <div class="container">
+            <ul class="social">
+                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                <li><a href="#"><i class="fa-brands fa-tripadvisor"></i></a></li>
+            </ul>
+            <p>&copy; 2017 <a href="https://uicookies.com/wrapbootstrap/instant" target="_blank" rel="noreferrer">Instant</a>. All Rights Reserved. Designed by <a href="https://uicookies.com/" target="_blank" rel="noreferrer">uiCookies</a></p>
+        </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" integrity="sha512-+KdfyvGNvJm9hw3rroWAt4EvsC0BpvyEukgqS0bkkCm1cW0XkyKADVY6jwxKF1uHmIiMaivGi99ZTSdKCbFf8g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="project.js"></script>
+</body>
+</html>
